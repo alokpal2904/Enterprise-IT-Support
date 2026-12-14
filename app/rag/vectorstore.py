@@ -134,3 +134,4 @@ def get_retriever():
 def add_documents(chunks):
     store = get_vectorstore()
     return store.add_documents(chunks)
+    
